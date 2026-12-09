@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvusuestats" type="id" />
+    <item name="tvActivaciones" type="id" />
+    <item name="tvDesactivaciones" type="id" />
+    <item name="tvAlertasCalor" type="id" />
+    <item name="tvTempPromedio" type="id" />
+    <item name="btnvolstats" type="id" />
+</resources>
